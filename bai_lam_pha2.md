@@ -6,7 +6,7 @@
 - **Link repository:** https://github.com/lttoan327ldh-dot/HCM-CNTT5_CTDL-GT_H01.git
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Claude
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
-
+https://claude.ai/share/49c4337f-27c2-4d9e-9b43-906e239bbf1e
 ## 4.6. Đơn giặt rời hàng chờ
 
 > Chấm trực tiếp trên file cleanpro/hang_doi.py (phương thức roi_hang).
